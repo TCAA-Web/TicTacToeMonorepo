@@ -1,7 +1,7 @@
 import { io } from "https://cdn.socket.io/4.8.4/socket.io.esm.min.js";
 
 export class GameModel {
-  constructor(serverUrl = "https://wwww.backend-production-c91abe5f.up.railway.app") {
+  constructor(serverUrl = "resplendent-wisdom.railway.internal") {
     this.socket = io(serverUrl);
     this.listeners = new Map();
     this.activeRoom = null;
